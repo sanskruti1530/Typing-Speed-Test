@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Typing Speed Test</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Typing Test </h1>
+        
+        <div id="quote-display" class="quote-display">
+            <p>Click START to begin the test.</p>
+        </div>
+        
+        <textarea id="quote-input" class="quote-input" placeholder="Start typing here..."></textarea>
+        
+        <div class="control-panel">
+            
+            <select id="source-select" class="source-select">
+                <option value="easy">Easy (Simple Words)</option>
+                <option value="medium">Medium (Standard Prose)</option>
+                <option value="hard">Hard (Punctuation & Jargon)</option>
+                <option value="code">Code Snippets (CPM)</option>
+            </select>
+
+            <button id="start-button" class="start-button">START</button>
+            
+            <div id="timer" class="timer">Time: 0s</div>
+
+            <div id="results" class="results hidden">
+                <p><span id="speed-label">WPM</span>: <span id="wpm">0</span></p>
+                <p>Accuracy: <span id="accuracy">0</span>%</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

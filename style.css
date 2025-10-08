@@ -1,0 +1,149 @@
+body {
+    font-family: 'Roboto Mono', monospace;
+    background-color: #1e1e1e; /* Dark theme */
+    color: #cccccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #252526;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 800px;
+}
+
+h1 {
+    text-align: center;
+    color: #00bcd4; /* Cyan highlight */
+    margin-bottom: 30px;
+}
+
+/* Quote Display Area */
+.quote-display {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    min-height: 100px;
+    line-height: 1.6;
+    font-size: 1.2rem;
+    border: 1px solid #3c3c3c;
+}
+
+.quote-display p {
+    margin: 0;
+}
+
+/* Individual Span Styling for Feedback */
+.correct {
+    color: #4CAF50; /* Green for correct */
+}
+
+.incorrect {
+    color: #dc3545; /* Red for incorrect */
+    background-color: rgba(220, 53, 69, 0.2);
+    border-bottom: 2px solid #dc3545; /* Highlight error */
+}
+
+.current {
+    background-color: #333; /* Highlight current word/char */
+    border-radius: 2px;
+}
+
+/* Input Area */
+.quote-input {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #00bcd4;
+    border-radius: 6px;
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-family: 'Roboto Mono', monospace;
+    resize: none;
+    outline: none;
+}
+.quote-input:focus {
+    border-color: #4CAF50; /* Green focus border */
+}
+
+/* Controls and Results */
+.control-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.start-button {
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1e1e1e;
+    background-color: #4CAF50; /* Green button */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.start-button:hover {
+    background-color: #388e3c;
+}
+
+.timer {
+    font-size: 1.2rem;
+    color: #ffc107; /* Yellow for time */
+    padding: 10px;
+    border: 1px dashed #ffc10744;
+    border-radius: 4px;
+}
+
+.results {
+    background-color: #333;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+.results p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.results span {
+    font-weight: 700;
+    color: #00bcd4;
+}
+
+.hidden {
+    display: none;
+}
+
+.disabled {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+
+/* Styling for the new Source Select Dropdown */
+.source-select {
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #cccccc;
+    background-color: #333333;
+    border: 1px solid #00bcd4;
+    border-radius: 4px;
+    cursor: pointer;
+    outline: none;
+}
+.source-select:hover {
+    border-color: #4CAF50;
+}
